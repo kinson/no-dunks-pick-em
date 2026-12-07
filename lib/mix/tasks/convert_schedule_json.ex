@@ -1,32 +1,109 @@
 defmodule Mix.Tasks.ConvertScheduleJson do
   @moduledoc """
-  Load teams into the database if they are not already present.
+  Download, save, and import the NBA schedule for the active season.
+
+      mix convert_schedule_json
+
+  The NBA feed serves its current season, which must match the active season
+  in the database.
+
+  To import a previously saved schedule:
+
+      mix convert_schedule_json schedules/2026-12-07-cup-games.json
   """
 
   use Mix.Task
 
   alias ClassicClips.Repo
 
-  alias ClassicClips.PickEm.{ScheduledGame, Team}
-  alias ClassicClips.PickEm.Season
+  alias ClassicClips.PickEm.{ScheduledGame, Season, Team}
+  alias ClassicClips.Services.Stats
 
   import Ecto.Query
 
   @impl Mix.Task
-  def run(args) do
-    Mix.Task.run("app.start")
+  def run([]) do
+    Mix.Task.run("app.config")
+    {:ok, _} = Application.ensure_all_started(:req)
 
-    [file_name | _] = args
+    Mix.shell().info("Downloading the current NBA schedule...")
 
-    input_file = Path.join("./", file_name)
+    {schedule, season_label, game_dates} =
+      case Stats.get_season_schedule() do
+        {:ok,
+         %{"leagueSchedule" => %{"seasonYear" => label, "gameDates" => [_ | _] = dates}} =
+             schedule}
+        when is_binary(label) ->
+          {schedule, label, dates}
 
-    current_season = Repo.one(from s in Season, where: s.current)
+        {:ok, _} ->
+          Mix.raise("NBA schedule feed did not return a populated schedule.")
 
+        {:error, reason} ->
+          Mix.raise("NBA schedule download failed: #{inspect(reason)}")
+      end
+
+    unless Regex.match?(~r/\A[0-9]{4}-[0-9]{2}\z/, season_label) do
+      Mix.raise("NBA schedule feed returned an invalid season: #{inspect(season_label)}.")
+    end
+
+    game_count = Enum.sum_by(game_dates, &length(&1["games"]))
+
+    if game_count == 0 do
+      Mix.raise("NBA schedule feed did not return any games.")
+    end
+
+    Mix.shell().info(
+      "Downloaded #{game_count} schedule entries for #{season_label}, including any TBD games."
+    )
+
+    path = Path.join("schedules", "#{Date.utc_today()}-#{season_label}-schedule.json")
+    File.mkdir_p!(Path.dirname(path))
+    File.write!(path, Jason.encode_to_iodata!(schedule, pretty: true))
+    Mix.shell().info("Saved NBA schedule to #{path}.")
+
+    with_current_season(fn season ->
+      end_year = season.year_end |> rem(100) |> Integer.to_string() |> String.pad_leading(2, "0")
+
+      if "#{season.year_start}-#{end_year}" != season_label do
+        Mix.raise(
+          "Active season is #{season.year_start}-#{season.year_end}, but the NBA feed is for #{season_label}."
+        )
+      end
+
+      import_schedule(schedule, season)
+    end)
+  end
+
+  def run([file]) do
+    schedule = file |> File.read!() |> Jason.decode!()
+    with_current_season(&import_schedule(schedule, &1))
+  end
+
+  def run(_) do
+    Mix.raise("Usage: mix convert_schedule_json [path/to/schedule.json]")
+  end
+
+  defp with_current_season(import) do
+    Mix.Task.run("app.config")
+
+    case Ecto.Migrator.with_repo(Repo, fn repo ->
+           season =
+             repo.one(from s in Season, where: s.current) ||
+               Mix.raise("No active season in the database.")
+
+           import.(season)
+         end) do
+      {:ok, result, _} -> result
+      {:error, reason} -> Mix.raise("Could not start the schedule database: #{inspect(reason)}")
+    end
+  end
+
+  defp import_schedule(schedule, current_season) do
     teams_by_abbreviation = Repo.all(Team) |> Enum.group_by(& &1.abbreviation)
 
     slim_schedule =
-      File.read!(input_file)
-      |> Jason.decode!()
+      schedule
       |> extract_games()
       |> Enum.filter(fn %{away_abbr: away_abbr, home_abbr: home_abbr} ->
         Map.has_key?(teams_by_abbreviation, away_abbr) and
@@ -59,10 +136,13 @@ defmodule Mix.Tasks.ConvertScheduleJson do
         |> Map.drop([:__meta__, :away_team, :home_team, :season])
       end)
 
-    Repo.insert_all(ScheduledGame, slim_schedule,
-      on_conflict: {:replace_all_except, [:id, :inserted_at]},
-      conflict_target: [:external_id]
-    )
+    {count, _} =
+      Repo.insert_all(ScheduledGame, slim_schedule,
+        on_conflict: {:replace_all_except, [:id, :inserted_at]},
+        conflict_target: [:external_id]
+      )
+
+    Mix.shell().info("Inserted or updated #{count} games for #{current_season.name}.")
   end
 
   # Legacy data.nba.com format (schedules before 2026)

@@ -2,6 +2,7 @@ defmodule ClassicClips.Services.Stats do
   @todays_games_url "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json"
 
   @box_score_url "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_"
+  @season_schedule_url "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json"
 
   @headers [
     {"User-Agent",
@@ -22,6 +23,10 @@ defmodule ClassicClips.Services.Stats do
 
   def get_boxscore_for_game(game_id) do
     get_box_score_url(game_id) |> get_json()
+  end
+
+  def get_season_schedule do
+    get_json(@season_schedule_url)
   end
 
   defp get_json(url) do

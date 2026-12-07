@@ -1,0 +1,4696 @@
+{
+  "meta": {
+    "version": 1,
+    "request": "http://nba.cloud/league/00/2026-27/scheduleleaguev2?Format=json",
+    "time": "2026-12-07T17:34:38.3438Z"
+  },
+  "leagueSchedule": {
+    "seasonYear": "2026-27",
+    "leagueId": "00",
+    "gameDates": [
+      {
+        "gameDate": "12/04/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601202",
+            "gameCode": "20261204/PHIATL",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-04T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-04T19:00:00Z",
+            "gameDateUTC": "2026-12-04T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-05T00:00:00Z",
+            "awayTeamTime": "2026-12-04T19:00:00Z",
+            "homeTeamTime": "2026-12-04T19:00:00Z",
+            "day": "Fri",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "East Quarterfinal",
+            "seriesText": "",
+            "arenaName": "State Farm Arena",
+            "arenaState": "GA",
+            "arenaCity": "Atlanta",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.amazon.com/gp/video/detail/amzn1.dv.gti.66925da5-e3fc-4558-804b-3e0f2375ecef?&ref_=dvm_liv_nba_fd",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1491,
+                  "broadcasterDisplay": "WZGC",
+                  "broadcasterAbbreviation": "WZGC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612737,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001839,
+                  "broadcasterDisplay": "NBCSP/PCK-PHI",
+                  "broadcasterAbbreviation": "NBCSP/PCK-PHI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nbc.com/watch/nba/sixers-vs-hawks/30000709",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612755,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1434,
+                  "broadcasterDisplay": "97.5 The Fanatic",
+                  "broadcasterAbbreviation": "WPEN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612755,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612737,
+              "teamName": "Hawks",
+              "teamCity": "Atlanta",
+              "teamTricode": "ATL",
+              "teamSlug": "hawks",
+              "wins": 14,
+              "losses": 8,
+              "score": 107,
+              "seed": 2
+            },
+            "awayTeam": {
+              "teamId": 1610612755,
+              "teamName": "76ers",
+              "teamCity": "Philadelphia",
+              "teamTricode": "PHI",
+              "teamSlug": "sixers",
+              "wins": 18,
+              "losses": 6,
+              "score": 98,
+              "seed": 3
+            },
+            "pointsLeaders": [
+              {
+                "personId": 2544,
+                "firstName": "LeBron",
+                "lastName": "James",
+                "teamId": 1610612755,
+                "teamCity": "Philadelphia",
+                "teamName": "76ers",
+                "teamTricode": "PHI",
+                "points": 28.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601203",
+            "gameCode": "20261204/SASDAL",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-04T00:00:00Z",
+            "gameTimeEst": "1900-01-01T21:30:00Z",
+            "gameDateTimeEst": "2026-12-04T21:30:00Z",
+            "gameDateUTC": "2026-12-04T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T02:30:00Z",
+            "gameDateTimeUTC": "2026-12-05T02:30:00Z",
+            "awayTeamTime": "2026-12-04T20:30:00Z",
+            "homeTeamTime": "2026-12-04T20:30:00Z",
+            "day": "Fri",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "West Quarterfinal",
+            "seriesText": "",
+            "arenaName": "American Airlines Center",
+            "arenaState": "TX",
+            "arenaCity": "Dallas",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.primevideo.com/detail/0OBXYRC4BHW8ASNSAGN4U0BALX?tr=za&jic=8%7CEgNhbGw%3D&ref_=atv_dp_amz_tc_h570hs_2_2",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001885,
+                  "broadcasterDisplay": "105.3 The Fan / S: KFZO-FM",
+                  "broadcasterAbbreviation": "KRLD-FM/KFZO-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612742,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001828,
+                  "broadcasterDisplay": "DAZN-SAS",
+                  "broadcasterAbbreviation": "DAZN-SAS",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1bpu1z8fp2cqh14dquszba7c29?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612759,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000260,
+                  "broadcasterDisplay": "WOAI/KXTN",
+                  "broadcasterAbbreviation": "WOAI/KXTN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612759,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612742,
+              "teamName": "Mavericks",
+              "teamCity": "Dallas",
+              "teamTricode": "DAL",
+              "teamSlug": "mavericks",
+              "wins": 12,
+              "losses": 10,
+              "score": 122,
+              "seed": 1
+            },
+            "awayTeam": {
+              "teamId": 1610612759,
+              "teamName": "Spurs",
+              "teamCity": "San Antonio",
+              "teamTricode": "SAS",
+              "teamSlug": "spurs",
+              "wins": 19,
+              "losses": 5,
+              "score": 129,
+              "seed": 4
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1641705,
+                "firstName": "Victor",
+                "lastName": "Wembanyama",
+                "teamId": 1610612759,
+                "teamCity": "San Antonio",
+                "teamName": "Spurs",
+                "teamTricode": "SAS",
+                "points": 40.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "gameDate": "12/05/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601201",
+            "gameCode": "20261205/BOSDET",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-05T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:30:00Z",
+            "gameDateTimeEst": "2026-12-05T19:30:00Z",
+            "gameDateUTC": "2026-12-05T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:30:00Z",
+            "gameDateTimeUTC": "2026-12-06T00:30:00Z",
+            "awayTeamTime": "2026-12-05T19:30:00Z",
+            "homeTeamTime": "2026-12-05T19:30:00Z",
+            "day": "Sat",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "East Quarterfinal",
+            "seriesText": "",
+            "arenaName": "Little Caesars Arena",
+            "arenaState": "MI",
+            "arenaCity": "Detroit",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.amazon.com/gp/video/detail/amzn1.dv.gti.ef0124d9-9378-4651-ae51-fed460ce4a1a?&ref_=dvm_liv_nba_fd",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1188,
+                  "broadcasterDisplay": "97.1 FM The Ticket",
+                  "broadcasterAbbreviation": "WXYT",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612765,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1471,
+                  "broadcasterDisplay": "98.5 The Sports Hub",
+                  "broadcasterAbbreviation": "WBZ-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612738,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612765,
+              "teamName": "Pistons",
+              "teamCity": "Detroit",
+              "teamTricode": "DET",
+              "teamSlug": "pistons",
+              "wins": 14,
+              "losses": 8,
+              "score": 103,
+              "seed": 1
+            },
+            "awayTeam": {
+              "teamId": 1610612738,
+              "teamName": "Celtics",
+              "teamCity": "Boston",
+              "teamTricode": "BOS",
+              "teamSlug": "celtics",
+              "wins": 15,
+              "losses": 8,
+              "score": 117,
+              "seed": 4
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1628369,
+                "firstName": "Jayson",
+                "lastName": "Tatum",
+                "teamId": 1610612738,
+                "teamCity": "Boston",
+                "teamName": "Celtics",
+                "teamTricode": "BOS",
+                "points": 27.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601204",
+            "gameCode": "20261205/MEMPOR",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-05T00:00:00Z",
+            "gameTimeEst": "1900-01-01T22:00:00Z",
+            "gameDateTimeEst": "2026-12-05T22:00:00Z",
+            "gameDateUTC": "2026-12-05T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T03:00:00Z",
+            "gameDateTimeUTC": "2026-12-06T03:00:00Z",
+            "awayTeamTime": "2026-12-05T21:00:00Z",
+            "homeTeamTime": "2026-12-05T19:00:00Z",
+            "day": "Sat",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "West Quarterfinal",
+            "seriesText": "",
+            "arenaName": "Moda Center",
+            "arenaState": "OR",
+            "arenaCity": "Portland",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.amazon.com/gp/video/detail/amzn1.dv.gti.cbc116d7-b97d-4b55-86c0-d76b918492f1?&ref_=dvm_liv_nba_fd",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1472,
+                  "broadcasterDisplay": "Rip City Radio 620",
+                  "broadcasterAbbreviation": "KPOJ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612757,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000152,
+                  "broadcasterDisplay": "ESPN 92.9FM/680AM",
+                  "broadcasterAbbreviation": "WMFS",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612763,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612757,
+              "teamName": "Trail Blazers",
+              "teamCity": "Portland",
+              "teamTricode": "POR",
+              "teamSlug": "blazers",
+              "wins": 15,
+              "losses": 8,
+              "score": 88,
+              "seed": 2
+            },
+            "awayTeam": {
+              "teamId": 1610612763,
+              "teamName": "Grizzlies",
+              "teamCity": "Memphis",
+              "teamTricode": "MEM",
+              "teamSlug": "grizzlies",
+              "wins": 16,
+              "losses": 8,
+              "score": 102,
+              "seed": 3
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1629630,
+                "firstName": "Ja",
+                "lastName": "Morant",
+                "teamId": 1610612757,
+                "teamCity": "Portland",
+                "teamName": "Trail Blazers",
+                "teamTricode": "POR",
+                "points": 26.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "gameDate": "12/06/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601205",
+            "gameCode": "20261206/PHXHOU",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T15:30:00Z",
+            "gameDateTimeEst": "2026-12-06T15:30:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T20:30:00Z",
+            "gameDateTimeUTC": "2026-12-06T20:30:00Z",
+            "awayTeamTime": "2026-12-06T13:30:00Z",
+            "homeTeamTime": "2026-12-06T14:30:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Toyota Center",
+            "arenaState": "TX",
+            "arenaCity": "Houston",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001834,
+                  "broadcasterDisplay": "SCHN/SCHN+",
+                  "broadcasterAbbreviation": "SCHN/SCHN+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.schnplus.com/live",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612745,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001911,
+                  "broadcasterDisplay": "790 AM / 740 AM / 101.7 FM",
+                  "broadcasterAbbreviation": "KBME/KTRH/K269GT",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612745,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000998,
+                  "broadcasterDisplay": "3TV / AZFS",
+                  "broadcasterAbbreviation": "KTVK/KPHE",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.azfamilysports.com/game/126-at-100-pm-mst--phoenix-suns-at-houston-rockets-1796075101323?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2026&utm_id=affiliate",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001855,
+                  "broadcasterDisplay": "AZ Sports 98.7 FM / S: KSUN 1400AM",
+                  "broadcasterAbbreviation": "KTAR-FM/KSUN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001033,
+                  "broadcasterDisplay": "Suns+",
+                  "broadcasterAbbreviation": "DTC-PHX",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612745,
+              "teamName": "Rockets",
+              "teamCity": "Houston",
+              "teamTricode": "HOU",
+              "teamSlug": "rockets",
+              "wins": 18,
+              "losses": 5,
+              "score": 121,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612756,
+              "teamName": "Suns",
+              "teamCity": "Phoenix",
+              "teamTricode": "PHX",
+              "teamSlug": "suns",
+              "wins": 10,
+              "losses": 12,
+              "score": 110,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1630578,
+                "firstName": "Alperen",
+                "lastName": "Sengun",
+                "teamId": 1610612745,
+                "teamCity": "Houston",
+                "teamName": "Rockets",
+                "teamTricode": "HOU",
+                "points": 35.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601206",
+            "gameCode": "20261206/MILUTA",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T17:00:00Z",
+            "gameDateTimeEst": "2026-12-06T17:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T22:00:00Z",
+            "gameDateTimeUTC": "2026-12-06T22:00:00Z",
+            "awayTeamTime": "2026-12-06T16:00:00Z",
+            "homeTeamTime": "2026-12-06T15:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Delta Center",
+            "arenaState": "UT",
+            "arenaCity": "Salt Lake City",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 122,
+                  "broadcasterDisplay": "KJZZ",
+                  "broadcasterAbbreviation": "KJZZ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001848,
+                  "broadcasterDisplay": "KSL 97.5 FM / S: KTUB",
+                  "broadcasterAbbreviation": "KSL-FM/KTUB",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001035,
+                  "broadcasterDisplay": "Jazz+",
+                  "broadcasterAbbreviation": "DTC-UTA",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 143,
+                  "broadcasterDisplay": "MY24",
+                  "broadcasterAbbreviation": "WCGV",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nba.com/bucks/watch",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1025,
+                  "broadcasterDisplay": "AM 620 WTMJ",
+                  "broadcasterAbbreviation": "WTMJ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001028,
+                  "broadcasterDisplay": "Bucks+",
+                  "broadcasterAbbreviation": "DTC-MIL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612762,
+              "teamName": "Jazz",
+              "teamCity": "Utah",
+              "teamTricode": "UTA",
+              "teamSlug": "jazz",
+              "wins": 6,
+              "losses": 18,
+              "score": 136,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612749,
+              "teamName": "Bucks",
+              "teamCity": "Milwaukee",
+              "teamTricode": "MIL",
+              "teamSlug": "bucks",
+              "wins": 5,
+              "losses": 19,
+              "score": 109,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1642846,
+                "firstName": "Ace",
+                "lastName": "Bailey",
+                "teamId": 1610612762,
+                "teamCity": "Utah",
+                "teamName": "Jazz",
+                "teamTricode": "UTA",
+                "points": 23.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601207",
+            "gameCode": "20261206/ORLCLE",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 3,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T18:00:00Z",
+            "gameDateTimeEst": "2026-12-06T18:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T23:00:00Z",
+            "gameDateTimeUTC": "2026-12-06T23:00:00Z",
+            "awayTeamTime": "2026-12-06T18:00:00Z",
+            "homeTeamTime": "2026-12-06T18:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Rocket Arena",
+            "arenaState": "OH",
+            "arenaCity": "Cleveland",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001820,
+                  "broadcasterDisplay": "DAZN-CLE",
+                  "broadcasterAbbreviation": "DAZN-CLE",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/7x2t51vay2501ie9fj7shcecd?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612739,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001554,
+                  "broadcasterDisplay": "WTAM 1100 / 100.7 WMMS / S: La Mega 1300",
+                  "broadcasterAbbreviation": "WTAM/WMMS/WJMO",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612739,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001821,
+                  "broadcasterDisplay": "MagicTV 27/DAZN-ORL",
+                  "broadcasterAbbreviation": "WRDQ/DAZN-ORL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1cmswyfsa9wno1htt3mm6ionny?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612753,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1733,
+                  "broadcasterDisplay": "96.9 FM The Game",
+                  "broadcasterAbbreviation": "WYGM-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612753,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612739,
+              "teamName": "Cavaliers",
+              "teamCity": "Cleveland",
+              "teamTricode": "CLE",
+              "teamSlug": "cavaliers",
+              "wins": 10,
+              "losses": 13,
+              "score": 105,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612753,
+              "teamName": "Magic",
+              "teamCity": "Orlando",
+              "teamTricode": "ORL",
+              "teamSlug": "magic",
+              "wins": 11,
+              "losses": 10,
+              "score": 118,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1630532,
+                "firstName": "Franz",
+                "lastName": "Wagner",
+                "teamId": 1610612753,
+                "teamCity": "Orlando",
+                "teamName": "Magic",
+                "teamTricode": "ORL",
+                "points": 37.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601208",
+            "gameCode": "20261206/WASNYK",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 4,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T18:00:00Z",
+            "gameDateTimeEst": "2026-12-06T18:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T23:00:00Z",
+            "gameDateTimeUTC": "2026-12-06T23:00:00Z",
+            "awayTeamTime": "2026-12-06T18:00:00Z",
+            "homeTeamTime": "2026-12-06T18:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Madison Square Garden",
+            "arenaState": "NY",
+            "arenaCity": "New York",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001826,
+                  "broadcasterDisplay": "MSG / DAZN",
+                  "broadcasterAbbreviation": "MSG/DAZN-MSG",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/kohl75sdfl981s5tzvzl59i4p?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612752,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001199,
+                  "broadcasterDisplay": "880 ESPN New York",
+                  "broadcasterAbbreviation": "WHSQ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612752,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001846,
+                  "broadcasterDisplay": "MNMT/Monumental+",
+                  "broadcasterAbbreviation": "MNMT/Monumental+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.monumentalsportsnetwork.com/game/wizards-knicks-120626?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2025&utm_id=affiliate&platform=web",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612764,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1186,
+                  "broadcasterDisplay": "106.7 The Fan",
+                  "broadcasterAbbreviation": "WJFK",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612764,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612752,
+              "teamName": "Knicks",
+              "teamCity": "New York",
+              "teamTricode": "NYK",
+              "teamSlug": "knicks",
+              "wins": 12,
+              "losses": 11,
+              "score": 112,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612764,
+              "teamName": "Wizards",
+              "teamCity": "Washington",
+              "teamTricode": "WAS",
+              "teamSlug": "wizards",
+              "wins": 8,
+              "losses": 15,
+              "score": 115,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1628973,
+                "firstName": "Jalen",
+                "lastName": "Brunson",
+                "teamId": 1610612752,
+                "teamCity": "New York",
+                "teamName": "Knicks",
+                "teamTricode": "NYK",
+                "points": 37.0
+              },
+              {
+                "personId": 203076,
+                "firstName": "Anthony",
+                "lastName": "Davis",
+                "teamId": 1610612764,
+                "teamCity": "Washington",
+                "teamName": "Wizards",
+                "teamTricode": "WAS",
+                "points": 37.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601209",
+            "gameCode": "20261206/LACMIN",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 5,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-06T19:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-07T00:00:00Z",
+            "awayTeamTime": "2026-12-06T16:00:00Z",
+            "homeTeamTime": "2026-12-06T18:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Target Center",
+            "arenaState": "MN",
+            "arenaCity": "Minneapolis",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001817,
+                  "broadcasterDisplay": "DAZN-MIN",
+                  "broadcasterAbbreviation": "DAZN-MIN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/10uz85kbsq4111wrq9g7iix7gj?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612750,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1380,
+                  "broadcasterDisplay": "830 WCCO",
+                  "broadcasterAbbreviation": "WCCO",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612750,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000874,
+                  "broadcasterDisplay": "ClipperVision",
+                  "broadcasterAbbreviation": "ClipperVision",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000284,
+                  "broadcasterDisplay": "AM 570 LA Sports / 1330 AM (S)",
+                  "broadcasterAbbreviation": "KLAC/KWKW",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001036,
+                  "broadcasterDisplay": "ClipperVision",
+                  "broadcasterAbbreviation": "DTC-LAC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612750,
+              "teamName": "Timberwolves",
+              "teamCity": "Minnesota",
+              "teamTricode": "MIN",
+              "teamSlug": "timberwolves",
+              "wins": 18,
+              "losses": 6,
+              "score": 105,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612746,
+              "teamName": "Clippers",
+              "teamCity": "LA",
+              "teamTricode": "LAC",
+              "teamSlug": "clippers",
+              "wins": 5,
+              "losses": 17,
+              "score": 104,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1627742,
+                "firstName": "Brandon",
+                "lastName": "Ingram",
+                "teamId": 1610612746,
+                "teamCity": "LA",
+                "teamName": "Clippers",
+                "teamTricode": "LAC",
+                "points": 35.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601210",
+            "gameCode": "20261206/LALOKC",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 6,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-06T19:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-07T00:00:00Z",
+            "awayTeamTime": "2026-12-06T16:00:00Z",
+            "homeTeamTime": "2026-12-06T18:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Paycom Center",
+            "arenaState": "OK",
+            "arenaCity": "Oklahoma City",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1742,
+                  "broadcasterDisplay": "KSBI OKC",
+                  "broadcasterAbbreviation": "KSBI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1574,
+                  "broadcasterDisplay": "WWLS/WKY",
+                  "broadcasterAbbreviation": "WWLS/WKY",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001031,
+                  "broadcasterDisplay": "Thunder+",
+                  "broadcasterAbbreviation": "DTC-OKC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1651,
+                  "broadcasterDisplay": "Spectrum SportsNet",
+                  "broadcasterAbbreviation": "SPECSN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001605,
+                  "broadcasterDisplay": "ESPN LA 710/980 KFWB",
+                  "broadcasterAbbreviation": "KSPN/KFWB",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001037,
+                  "broadcasterDisplay": "Spectrum SportsNet+",
+                  "broadcasterAbbreviation": "DTC-LAL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612760,
+              "teamName": "Thunder",
+              "teamCity": "Oklahoma City",
+              "teamTricode": "OKC",
+              "teamSlug": "thunder",
+              "wins": 11,
+              "losses": 12,
+              "score": 113,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612747,
+              "teamName": "Lakers",
+              "teamCity": "Los Angeles",
+              "teamTricode": "LAL",
+              "teamSlug": "lakers",
+              "wins": 18,
+              "losses": 5,
+              "score": 117,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 1629029,
+                "firstName": "Luka",
+                "lastName": "Doncic",
+                "teamId": 1610612747,
+                "teamCity": "Los Angeles",
+                "teamName": "Lakers",
+                "teamTricode": "LAL",
+                "points": 27.0
+              }
+            ]
+          },
+          {
+            "gameId": "0022601211",
+            "gameCode": "20261206/SACDEN",
+            "gameStatus": 3,
+            "gameStatusText": "Final",
+            "gameSequence": 7,
+            "gameDateEst": "2026-12-06T00:00:00Z",
+            "gameTimeEst": "1900-01-01T21:00:00Z",
+            "gameDateTimeEst": "2026-12-06T21:00:00Z",
+            "gameDateUTC": "2026-12-06T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T02:00:00Z",
+            "gameDateTimeUTC": "2026-12-07T02:00:00Z",
+            "awayTeamTime": "2026-12-06T18:00:00Z",
+            "homeTeamTime": "2026-12-06T19:00:00Z",
+            "day": "Sun",
+            "monthNum": 12,
+            "weekNumber": 7,
+            "weekName": "Week 7",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Ball Arena",
+            "arenaState": "CO",
+            "arenaCity": "Denver",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001798,
+                  "broadcasterDisplay": "Altitude/Altitude+",
+                  "broadcasterAbbreviation": "ALT/ALT+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.altitudeplus.com/game/126-at-700-pm-mt--sacramento-kings-vs-denver-nuggets-1796113403110?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2025&utm_id=affiliate",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612743,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1730,
+                  "broadcasterDisplay": "Altitude Sports Radio 92.5 FM",
+                  "broadcasterAbbreviation": "KKSE-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612743,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001842,
+                  "broadcasterDisplay": "NBCSCA/PCK-SAC",
+                  "broadcasterAbbreviation": "NBCSCA/PCK-SAC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nbc.com/watch/nba/kings-vs-nuggets/30000761",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612758,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001847,
+                  "broadcasterDisplay": "Kings Radio",
+                  "broadcasterAbbreviation": "Kings Radio",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612758,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612743,
+              "teamName": "Nuggets",
+              "teamCity": "Denver",
+              "teamTricode": "DEN",
+              "teamSlug": "nuggets",
+              "wins": 12,
+              "losses": 9,
+              "score": 115,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612758,
+              "teamName": "Kings",
+              "teamCity": "Sacramento",
+              "teamTricode": "SAC",
+              "teamSlug": "kings",
+              "wins": 2,
+              "losses": 20,
+              "score": 102,
+              "seed": 0
+            },
+            "pointsLeaders": [
+              {
+                "personId": 203999,
+                "firstName": "Nikola",
+                "lastName": "Jokic",
+                "teamId": 1610612743,
+                "teamCity": "Denver",
+                "teamName": "Nuggets",
+                "teamTricode": "DEN",
+                "points": 30.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "gameDate": "12/07/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601212",
+            "gameCode": "20261207/MIAIND",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-07T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-07T19:00:00Z",
+            "gameDateUTC": "2026-12-07T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-08T00:00:00Z",
+            "awayTeamTime": "2026-12-07T19:00:00Z",
+            "homeTeamTime": "2026-12-07T19:00:00Z",
+            "day": "Mon",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Gainbridge Fieldhouse",
+            "arenaState": "IN",
+            "arenaCity": "Indianapolis",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001488,
+                  "broadcasterDisplay": "NBC Sports Network",
+                  "broadcasterAbbreviation": "NBCSN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 7,
+                  "localizationRegion": "National"
+                },
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001453,
+                  "broadcasterDisplay": "Peacock",
+                  "broadcasterAbbreviation": "Peacock",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://peacocktv.app.link/yyyfI9kUv8b",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 3,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001818,
+                  "broadcasterDisplay": "DAZN-IND",
+                  "broadcasterAbbreviation": "DAZN-IND",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/4l0ks9koy1ef1a3vltq5psdr1?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612754,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1641,
+                  "broadcasterDisplay": "93.5/107.5 The Fan",
+                  "broadcasterAbbreviation": "WFNI-FM/AM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612754,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001523,
+                  "broadcasterDisplay": "FM 104.3 WQAM / S: WAQI 710",
+                  "broadcasterAbbreviation": "WQAM-FM/WAQI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612748,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612754,
+              "teamName": "Pacers",
+              "teamCity": "Indiana",
+              "teamTricode": "IND",
+              "teamSlug": "pacers",
+              "wins": 8,
+              "losses": 14,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612748,
+              "teamName": "Heat",
+              "teamCity": "Miami",
+              "teamTricode": "MIA",
+              "teamSlug": "heat",
+              "wins": 14,
+              "losses": 7,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601213",
+            "gameCode": "20261207/CHATOR",
+            "gameStatus": 1,
+            "gameStatusText": "7:30 pm ET",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-07T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:30:00Z",
+            "gameDateTimeEst": "2026-12-07T19:30:00Z",
+            "gameDateUTC": "2026-12-07T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:30:00Z",
+            "gameDateTimeUTC": "2026-12-08T00:30:00Z",
+            "awayTeamTime": "2026-12-07T19:30:00Z",
+            "homeTeamTime": "2026-12-07T19:30:00Z",
+            "day": "Mon",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Scotiabank Arena",
+            "arenaState": "ON",
+            "arenaCity": "Toronto",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001822,
+                  "broadcasterDisplay": "TV 64/DAZN-CHA",
+                  "broadcasterAbbreviation": "WAXN/DAZN-CHA",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/s50iccaw4v8c14c313mszv28c?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612766,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000862,
+                  "broadcasterDisplay": "WFNZ 92.7 FM",
+                  "broadcasterAbbreviation": "WFNZ-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612766,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612761,
+              "teamName": "Raptors",
+              "teamCity": "Toronto",
+              "teamTricode": "TOR",
+              "teamSlug": "raptors",
+              "wins": 8,
+              "losses": 13,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612766,
+              "teamName": "Hornets",
+              "teamCity": "Charlotte",
+              "teamTricode": "CHA",
+              "teamSlug": "hornets",
+              "wins": 5,
+              "losses": 15,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601214",
+            "gameCode": "20261207/BKNCHI",
+            "gameStatus": 1,
+            "gameStatusText": "8:00 pm ET",
+            "gameSequence": 3,
+            "gameDateEst": "2026-12-07T00:00:00Z",
+            "gameTimeEst": "1900-01-01T20:00:00Z",
+            "gameDateTimeEst": "2026-12-07T20:00:00Z",
+            "gameDateUTC": "2026-12-07T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T01:00:00Z",
+            "gameDateTimeUTC": "2026-12-08T01:00:00Z",
+            "awayTeamTime": "2026-12-07T20:00:00Z",
+            "homeTeamTime": "2026-12-07T19:00:00Z",
+            "day": "Mon",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "United Center",
+            "arenaState": "IL",
+            "arenaCity": "Chicago",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001830,
+                  "broadcasterDisplay": "CHSN/CHSN App",
+                  "broadcasterAbbreviation": "CHSN/CHSN App",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.chsn.com/game/127-at-700-pm-ct--brooklyn-nets-vs-chicago-bulls-1796073143867",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612741,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1687,
+                  "broadcasterDisplay": "104.3 The Score",
+                  "broadcasterAbbreviation": "WSCR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612741,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001884,
+                  "broadcasterDisplay": "YES / DAZN",
+                  "broadcasterAbbreviation": "YES/DAZN-YES",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/9lrd3h90csxn1y2mygaeqg38h?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612751,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000267,
+                  "broadcasterDisplay": "WFAN-FM",
+                  "broadcasterAbbreviation": "WFAN-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612751,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612741,
+              "teamName": "Bulls",
+              "teamCity": "Chicago",
+              "teamTricode": "CHI",
+              "teamSlug": "bulls",
+              "wins": 8,
+              "losses": 13,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612751,
+              "teamName": "Nets",
+              "teamCity": "Brooklyn",
+              "teamTricode": "BKN",
+              "teamSlug": "nets",
+              "wins": 6,
+              "losses": 15,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601215",
+            "gameCode": "20261207/GSWNOP",
+            "gameStatus": 1,
+            "gameStatusText": "8:00 pm ET",
+            "gameSequence": 4,
+            "gameDateEst": "2026-12-07T00:00:00Z",
+            "gameTimeEst": "1900-01-01T20:00:00Z",
+            "gameDateTimeEst": "2026-12-07T20:00:00Z",
+            "gameDateUTC": "2026-12-07T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T01:00:00Z",
+            "gameDateTimeUTC": "2026-12-08T01:00:00Z",
+            "awayTeamTime": "2026-12-07T17:00:00Z",
+            "homeTeamTime": "2026-12-07T19:00:00Z",
+            "day": "Mon",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Smoothie King Center",
+            "arenaState": "LA",
+            "arenaCity": "New Orleans",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001211,
+                  "broadcasterDisplay": "GCSEN",
+                  "broadcasterAbbreviation": "GCSEN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1437,
+                  "broadcasterDisplay": "WWL 870 AM / 105.3 FM",
+                  "broadcasterAbbreviation": "WWL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001030,
+                  "broadcasterDisplay": "Pelicans+",
+                  "broadcasterAbbreviation": "DTC-NOP",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001833,
+                  "broadcasterDisplay": "NBCSBA/PCK-GSW",
+                  "broadcasterAbbreviation": "NBCSBA/PCK-GSW",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nbc.com/watch/nba/warriors-vs-pelicans/30000762",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612744,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1597,
+                  "broadcasterDisplay": "95.7 The Game",
+                  "broadcasterAbbreviation": "KGMZ-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612744,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612740,
+              "teamName": "Pelicans",
+              "teamCity": "New Orleans",
+              "teamTricode": "NOP",
+              "teamSlug": "pelicans",
+              "wins": 7,
+              "losses": 16,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612744,
+              "teamName": "Warriors",
+              "teamCity": "Golden State",
+              "teamTricode": "GSW",
+              "teamSlug": "warriors",
+              "wins": 11,
+              "losses": 10,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          }
+        ]
+      },
+      {
+        "gameDate": "12/08/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601229",
+            "gameCode": "20261208/BOSATL",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-08T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-08T19:00:00Z",
+            "gameDateUTC": "2026-12-08T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-09T00:00:00Z",
+            "awayTeamTime": "2026-12-08T19:00:00Z",
+            "homeTeamTime": "2026-12-08T19:00:00Z",
+            "day": "Tue",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "East Semifinal",
+            "seriesText": "",
+            "arenaName": "State Farm Arena",
+            "arenaState": "GA",
+            "arenaCity": "Atlanta",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.amazon.com/gp/video/detail/amzn1.dv.gti.92e83bf2-d578-483a-b6f5-52e98a97679c?&ref_=dvm_liv_nba_fd",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 3,
+                  "broadcasterDisplay": "ESPN Radio",
+                  "broadcasterAbbreviation": "ESPNR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                },
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1491,
+                  "broadcasterDisplay": "WZGC",
+                  "broadcasterAbbreviation": "WZGC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612737,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1720,
+                  "broadcasterDisplay": "WROR (105.7 FM)",
+                  "broadcasterAbbreviation": "WROR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612738,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612737,
+              "teamName": "Hawks",
+              "teamCity": "Atlanta",
+              "teamTricode": "ATL",
+              "teamSlug": "hawks",
+              "wins": 14,
+              "losses": 8,
+              "score": 0,
+              "seed": 2
+            },
+            "awayTeam": {
+              "teamId": 1610612738,
+              "teamName": "Celtics",
+              "teamCity": "Boston",
+              "teamTricode": "BOS",
+              "teamSlug": "celtics",
+              "wins": 15,
+              "losses": 8,
+              "score": 0,
+              "seed": 4
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601230",
+            "gameCode": "20261208/SASMEM",
+            "gameStatus": 1,
+            "gameStatusText": "9:30 pm ET",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-08T00:00:00Z",
+            "gameTimeEst": "1900-01-01T21:30:00Z",
+            "gameDateTimeEst": "2026-12-08T21:30:00Z",
+            "gameDateUTC": "2026-12-08T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T02:30:00Z",
+            "gameDateTimeUTC": "2026-12-09T02:30:00Z",
+            "awayTeamTime": "2026-12-08T20:30:00Z",
+            "homeTeamTime": "2026-12-08T20:30:00Z",
+            "day": "Tue",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "Emirates NBA Cup",
+            "gameSubLabel": "West Semifinal",
+            "seriesText": "",
+            "arenaName": "FedExForum",
+            "arenaState": "TN",
+            "arenaCity": "Memphis",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "in-season-knockout",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000664,
+                  "broadcasterDisplay": "Prime Video",
+                  "broadcasterAbbreviation": "Amazon",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.amazon.com/gp/video/detail/amzn1.dv.gti.1e4674dc-a4c9-4ade-8789-34808f8a19f8?&ref_=dvm_liv_nba_fd",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": 4,
+                  "localizationRegion": ""
+                }
+              ],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 3,
+                  "broadcasterDisplay": "ESPN Radio",
+                  "broadcasterAbbreviation": "ESPNR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                },
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [],
+              "homeRadioBroadcasters": [],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000260,
+                  "broadcasterDisplay": "WOAI/KXTN",
+                  "broadcasterAbbreviation": "WOAI/KXTN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612759,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612763,
+              "teamName": "Grizzlies",
+              "teamCity": "Memphis",
+              "teamTricode": "MEM",
+              "teamSlug": "grizzlies",
+              "wins": 16,
+              "losses": 8,
+              "score": 0,
+              "seed": 3
+            },
+            "awayTeam": {
+              "teamId": 1610612759,
+              "teamName": "Spurs",
+              "teamCity": "San Antonio",
+              "teamTricode": "SAS",
+              "teamSlug": "spurs",
+              "wins": 19,
+              "losses": 5,
+              "score": 0,
+              "seed": 4
+            },
+            "pointsLeaders": []
+          }
+        ]
+      },
+      {
+        "gameDate": "12/10/2026 00:00:00",
+        "games": [
+          {
+            "gameId": "0022601216",
+            "gameCode": "20261210/NYKCHA",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 1,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-10T19:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:00:00Z",
+            "awayTeamTime": "2026-12-10T19:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Spectrum Center",
+            "arenaState": "NC",
+            "arenaCity": "Charlotte",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001822,
+                  "broadcasterDisplay": "TV 64/DAZN-CHA",
+                  "broadcasterAbbreviation": "WAXN/DAZN-CHA",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1pnglsajvcmlf18pgz4gty7ux1?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612766,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000862,
+                  "broadcasterDisplay": "WFNZ 92.7 FM",
+                  "broadcasterAbbreviation": "WFNZ-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612766,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001826,
+                  "broadcasterDisplay": "MSG / DAZN",
+                  "broadcasterAbbreviation": "MSG/DAZN-MSG",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/b8n5nnaw1fnq1ghav0b1ddze4?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612752,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001199,
+                  "broadcasterDisplay": "880 ESPN New York",
+                  "broadcasterAbbreviation": "WHSQ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612752,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612766,
+              "teamName": "Hornets",
+              "teamCity": "Charlotte",
+              "teamTricode": "CHA",
+              "teamSlug": "hornets",
+              "wins": 5,
+              "losses": 15,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612752,
+              "teamName": "Knicks",
+              "teamCity": "New York",
+              "teamTricode": "NYK",
+              "teamSlug": "knicks",
+              "wins": 12,
+              "losses": 11,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601217",
+            "gameCode": "20261210/CHIORL",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 2,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-10T19:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:00:00Z",
+            "awayTeamTime": "2026-12-10T18:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Kia Center",
+            "arenaState": "FL",
+            "arenaCity": "Orlando",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001821,
+                  "broadcasterDisplay": "MagicTV 27/DAZN-ORL",
+                  "broadcasterAbbreviation": "WRDQ/DAZN-ORL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/nquq4w133tzd1jq6fyikr705e?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612753,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1733,
+                  "broadcasterDisplay": "96.9 FM The Game",
+                  "broadcasterAbbreviation": "WYGM-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612753,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001867,
+                  "broadcasterDisplay": "CHSN+/CHSN App",
+                  "broadcasterAbbreviation": "CHSN+/CHSN App",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.chsn.com/game/1210-at-600-pm-ct--chicago-bulls-vs-orlando-magic-1796073744051",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612741,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1687,
+                  "broadcasterDisplay": "104.3 The Score",
+                  "broadcasterAbbreviation": "WSCR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612741,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612753,
+              "teamName": "Magic",
+              "teamCity": "Orlando",
+              "teamTricode": "ORL",
+              "teamSlug": "magic",
+              "wins": 11,
+              "losses": 10,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612741,
+              "teamName": "Bulls",
+              "teamCity": "Chicago",
+              "teamTricode": "CHI",
+              "teamSlug": "bulls",
+              "wins": 8,
+              "losses": 13,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601218",
+            "gameCode": "20261210/INDWAS",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 3,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-10T19:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:00:00Z",
+            "awayTeamTime": "2026-12-10T19:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Capital One Arena",
+            "arenaState": "DC",
+            "arenaCity": "Washington",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001846,
+                  "broadcasterDisplay": "MNMT/Monumental+",
+                  "broadcasterAbbreviation": "MNMT/Monumental+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.monumentalsportsnetwork.com/game/pacers-wizards-121026?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2025&utm_id=affiliate&platform=web",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612764,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1002011,
+                  "broadcasterDisplay": "The Team 980 AM/Bloomberg 99.1",
+                  "broadcasterAbbreviation": "WTEM/WDCH",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612764,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001818,
+                  "broadcasterDisplay": "DAZN-IND",
+                  "broadcasterAbbreviation": "DAZN-IND",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1utaxsv8dnxs51hu408okidy8f?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612754,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1641,
+                  "broadcasterDisplay": "93.5/107.5 The Fan",
+                  "broadcasterAbbreviation": "WFNI-FM/AM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612754,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612764,
+              "teamName": "Wizards",
+              "teamCity": "Washington",
+              "teamTricode": "WAS",
+              "teamSlug": "wizards",
+              "wins": 8,
+              "losses": 15,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612754,
+              "teamName": "Pacers",
+              "teamCity": "Indiana",
+              "teamTricode": "IND",
+              "teamSlug": "pacers",
+              "wins": 8,
+              "losses": 14,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601219",
+            "gameCode": "20261210/NOPBKN",
+            "gameStatus": 1,
+            "gameStatusText": "7:30 pm ET",
+            "gameSequence": 5,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:30:00Z",
+            "gameDateTimeEst": "2026-12-10T19:30:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:30:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:30:00Z",
+            "awayTeamTime": "2026-12-10T18:30:00Z",
+            "homeTeamTime": "2026-12-10T19:30:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Barclays Center",
+            "arenaState": "NY",
+            "arenaCity": "Brooklyn",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001884,
+                  "broadcasterDisplay": "YES / DAZN",
+                  "broadcasterAbbreviation": "YES/DAZN-YES",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1jghhvionvqarzq3qeus3t3il?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612751,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000267,
+                  "broadcasterDisplay": "WFAN-FM",
+                  "broadcasterAbbreviation": "WFAN-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612751,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001211,
+                  "broadcasterDisplay": "GCSEN",
+                  "broadcasterAbbreviation": "GCSEN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1437,
+                  "broadcasterDisplay": "WWL 870 AM / 105.3 FM",
+                  "broadcasterAbbreviation": "WWL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001030,
+                  "broadcasterDisplay": "Pelicans+",
+                  "broadcasterAbbreviation": "DTC-NOP",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612740,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612751,
+              "teamName": "Nets",
+              "teamCity": "Brooklyn",
+              "teamTricode": "BKN",
+              "teamSlug": "nets",
+              "wins": 6,
+              "losses": 15,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612740,
+              "teamName": "Pelicans",
+              "teamCity": "New Orleans",
+              "teamTricode": "NOP",
+              "teamSlug": "pelicans",
+              "wins": 7,
+              "losses": 16,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601220",
+            "gameCode": "20261210/CLEMIA",
+            "gameStatus": 1,
+            "gameStatusText": "7:30 pm ET",
+            "gameSequence": 6,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:30:00Z",
+            "gameDateTimeEst": "2026-12-10T19:30:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:30:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:30:00Z",
+            "awayTeamTime": "2026-12-10T19:30:00Z",
+            "homeTeamTime": "2026-12-10T19:30:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Kaseya Center",
+            "arenaState": "FL",
+            "arenaCity": "Miami",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001835,
+                  "broadcasterDisplay": "WPLG Local 10/Local10+ Platinum",
+                  "broadcasterAbbreviation": "WPLG/Local10+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://local10plusplatinum.maz.tv/open?deeplink=local10platinum://item/3776211-3882966?item=44d4cc7fbb9f4bd72cf272489b39eadf-3742525-3848761",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612748,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001523,
+                  "broadcasterDisplay": "FM 104.3 WQAM / S: WAQI 710",
+                  "broadcasterAbbreviation": "WQAM-FM/WAQI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612748,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001820,
+                  "broadcasterDisplay": "DAZN-CLE",
+                  "broadcasterAbbreviation": "DAZN-CLE",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1jhwb7wwlnlhr1xlw039jnvt0s?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612739,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001554,
+                  "broadcasterDisplay": "WTAM 1100 / 100.7 WMMS / S: La Mega 1300",
+                  "broadcasterAbbreviation": "WTAM/WMMS/WJMO",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612739,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612748,
+              "teamName": "Heat",
+              "teamCity": "Miami",
+              "teamTricode": "MIA",
+              "teamSlug": "heat",
+              "wins": 14,
+              "losses": 7,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612739,
+              "teamName": "Cavaliers",
+              "teamCity": "Cleveland",
+              "teamTricode": "CLE",
+              "teamSlug": "cavaliers",
+              "wins": 10,
+              "losses": 13,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601221",
+            "gameCode": "20261210/TORMIL",
+            "gameStatus": 1,
+            "gameStatusText": "8:00 pm ET",
+            "gameSequence": 7,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T20:00:00Z",
+            "gameDateTimeEst": "2026-12-10T20:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T01:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T01:00:00Z",
+            "awayTeamTime": "2026-12-10T20:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Fiserv Forum",
+            "arenaState": "WI",
+            "arenaCity": "Milwaukee",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 143,
+                  "broadcasterDisplay": "MY24",
+                  "broadcasterAbbreviation": "WCGV",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nba.com/bucks/watch",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1025,
+                  "broadcasterDisplay": "AM 620 WTMJ",
+                  "broadcasterAbbreviation": "WTMJ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001028,
+                  "broadcasterDisplay": "Bucks+",
+                  "broadcasterAbbreviation": "DTC-MIL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612749,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [],
+              "awayRadioBroadcasters": [],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612749,
+              "teamName": "Bucks",
+              "teamCity": "Milwaukee",
+              "teamTricode": "MIL",
+              "teamSlug": "bucks",
+              "wins": 5,
+              "losses": 19,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612761,
+              "teamName": "Raptors",
+              "teamCity": "Toronto",
+              "teamTricode": "TOR",
+              "teamSlug": "raptors",
+              "wins": 8,
+              "losses": 13,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601222",
+            "gameCode": "20261210/OKCPHX",
+            "gameStatus": 1,
+            "gameStatusText": "9:00 pm ET",
+            "gameSequence": 9,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T21:00:00Z",
+            "gameDateTimeEst": "2026-12-10T21:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T02:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T02:00:00Z",
+            "awayTeamTime": "2026-12-10T20:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Mortgage Matchup Center",
+            "arenaState": "AZ",
+            "arenaCity": "Phoenix",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000998,
+                  "broadcasterDisplay": "3TV / AZFS",
+                  "broadcasterAbbreviation": "KTVK/KPHE",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.azfamilysports.com/game/1210-at-630-pm-mst--oklahoma-city-thunder-at-phoenix-suns-1796075161278?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2026&utm_id=affiliate",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001855,
+                  "broadcasterDisplay": "AZ Sports 98.7 FM / S: KSUN 1400AM",
+                  "broadcasterAbbreviation": "KTAR-FM/KSUN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001033,
+                  "broadcasterDisplay": "Suns+",
+                  "broadcasterAbbreviation": "DTC-PHX",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612756,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1742,
+                  "broadcasterDisplay": "KSBI OKC",
+                  "broadcasterAbbreviation": "KSBI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1140,
+                  "broadcasterDisplay": "WWLS 98.1FM OKC",
+                  "broadcasterAbbreviation": "WWLS",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001031,
+                  "broadcasterDisplay": "Thunder+",
+                  "broadcasterAbbreviation": "DTC-OKC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612760,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612756,
+              "teamName": "Suns",
+              "teamCity": "Phoenix",
+              "teamTricode": "PHX",
+              "teamSlug": "suns",
+              "wins": 10,
+              "losses": 12,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612760,
+              "teamName": "Thunder",
+              "teamCity": "Oklahoma City",
+              "teamTricode": "OKC",
+              "teamSlug": "thunder",
+              "wins": 11,
+              "losses": 12,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601223",
+            "gameCode": "20261210/DENGSW",
+            "gameStatus": 1,
+            "gameStatusText": "10:00 pm ET",
+            "gameSequence": 10,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T22:00:00Z",
+            "gameDateTimeEst": "2026-12-10T22:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T03:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T03:00:00Z",
+            "awayTeamTime": "2026-12-10T20:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Chase Center",
+            "arenaState": "CA",
+            "arenaCity": "San Francisco",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001833,
+                  "broadcasterDisplay": "NBCSBA/PCK-GSW",
+                  "broadcasterAbbreviation": "NBCSBA/PCK-GSW",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nbc.com/watch/nba/nuggets-vs-warriors/30000763",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612744,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1597,
+                  "broadcasterDisplay": "95.7 The Game",
+                  "broadcasterAbbreviation": "KGMZ-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612744,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001798,
+                  "broadcasterDisplay": "Altitude/Altitude+",
+                  "broadcasterAbbreviation": "ALT/ALT+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.altitudeplus.com/game/1210-at-800-pm-mt--denver-nuggets-vs-golden-state-1796113403118?utm_source=NBA&utm_medium=SchedulePage&utm_campaign=NBA_affiliate_2025&utm_id=affiliate",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612743,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1730,
+                  "broadcasterDisplay": "Altitude Sports Radio 92.5 FM",
+                  "broadcasterAbbreviation": "KKSE-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612743,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612744,
+              "teamName": "Warriors",
+              "teamCity": "Golden State",
+              "teamTricode": "GSW",
+              "teamSlug": "warriors",
+              "wins": 11,
+              "losses": 10,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612743,
+              "teamName": "Nuggets",
+              "teamCity": "Denver",
+              "teamTricode": "DEN",
+              "teamSlug": "nuggets",
+              "wins": 12,
+              "losses": 9,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601224",
+            "gameCode": "20261210/UTALAL",
+            "gameStatus": 1,
+            "gameStatusText": "10:00 pm ET",
+            "gameSequence": 11,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T22:00:00Z",
+            "gameDateTimeEst": "2026-12-10T22:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T03:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T03:00:00Z",
+            "awayTeamTime": "2026-12-10T20:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Crypto.com Arena",
+            "arenaState": "CA",
+            "arenaCity": "Los Angeles",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1651,
+                  "broadcasterDisplay": "Spectrum SportsNet",
+                  "broadcasterAbbreviation": "SPECSN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001605,
+                  "broadcasterDisplay": "ESPN LA 710/980 KFWB",
+                  "broadcasterAbbreviation": "KSPN/KFWB",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001037,
+                  "broadcasterDisplay": "Spectrum SportsNet+",
+                  "broadcasterAbbreviation": "DTC-LAL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612747,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 122,
+                  "broadcasterDisplay": "KJZZ",
+                  "broadcasterAbbreviation": "KJZZ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001848,
+                  "broadcasterDisplay": "KSL 97.5 FM / S: KTUB",
+                  "broadcasterAbbreviation": "KSL-FM/KTUB",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001035,
+                  "broadcasterDisplay": "Jazz+",
+                  "broadcasterAbbreviation": "DTC-UTA",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612762,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612747,
+              "teamName": "Lakers",
+              "teamCity": "Los Angeles",
+              "teamTricode": "LAL",
+              "teamSlug": "lakers",
+              "wins": 18,
+              "losses": 5,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612762,
+              "teamName": "Jazz",
+              "teamCity": "Utah",
+              "teamTricode": "UTA",
+              "teamSlug": "jazz",
+              "wins": 6,
+              "losses": 18,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601225",
+            "gameCode": "20261210/MINSAC",
+            "gameStatus": 1,
+            "gameStatusText": "10:00 pm ET",
+            "gameSequence": 12,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T22:00:00Z",
+            "gameDateTimeEst": "2026-12-10T22:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T03:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T03:00:00Z",
+            "awayTeamTime": "2026-12-10T21:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Golden 1 Center",
+            "arenaState": "CA",
+            "arenaCity": "Sacramento",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001842,
+                  "broadcasterDisplay": "NBCSCA/PCK-SAC",
+                  "broadcasterAbbreviation": "NBCSCA/PCK-SAC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.nbc.com/watch/nba/timberwolves-vs-kings/30000764",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612758,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001847,
+                  "broadcasterDisplay": "Kings Radio",
+                  "broadcasterAbbreviation": "Kings Radio",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612758,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001817,
+                  "broadcasterDisplay": "DAZN-MIN",
+                  "broadcasterAbbreviation": "DAZN-MIN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/1fub2can5wndyzg97zdsq6ioj?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612750,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1380,
+                  "broadcasterDisplay": "830 WCCO",
+                  "broadcasterAbbreviation": "WCCO",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612750,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612758,
+              "teamName": "Kings",
+              "teamCity": "Sacramento",
+              "teamTricode": "SAC",
+              "teamSlug": "kings",
+              "wins": 2,
+              "losses": 20,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612750,
+              "teamName": "Timberwolves",
+              "teamCity": "Minnesota",
+              "teamTricode": "MIN",
+              "teamSlug": "timberwolves",
+              "wins": 18,
+              "losses": 6,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601226",
+            "gameCode": "20261210/HOULAC",
+            "gameStatus": 1,
+            "gameStatusText": "10:30 pm ET",
+            "gameSequence": 13,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T22:30:00Z",
+            "gameDateTimeEst": "2026-12-10T22:30:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T03:30:00Z",
+            "gameDateTimeUTC": "2026-12-11T03:30:00Z",
+            "awayTeamTime": "2026-12-10T21:30:00Z",
+            "homeTeamTime": "2026-12-10T19:30:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Intuit Dome",
+            "arenaState": "CA",
+            "arenaCity": "Inglewood",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1000874,
+                  "broadcasterDisplay": "ClipperVision",
+                  "broadcasterAbbreviation": "ClipperVision",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1000284,
+                  "broadcasterDisplay": "AM 570 LA Sports / 1330 AM (S)",
+                  "broadcasterAbbreviation": "KLAC/KWKW",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001036,
+                  "broadcasterDisplay": "ClipperVision",
+                  "broadcasterAbbreviation": "DTC-LAC",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612746,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001834,
+                  "broadcasterDisplay": "SCHN/SCHN+",
+                  "broadcasterAbbreviation": "SCHN/SCHN+",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.schnplus.com/live",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612745,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001911,
+                  "broadcasterDisplay": "790 AM / 740 AM / 101.7 FM",
+                  "broadcasterAbbreviation": "KBME/KTRH/K269GT",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612745,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612746,
+              "teamName": "Clippers",
+              "teamCity": "LA",
+              "teamTricode": "LAC",
+              "teamSlug": "clippers",
+              "wins": 5,
+              "losses": 17,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612745,
+              "teamName": "Rockets",
+              "teamCity": "Houston",
+              "teamTricode": "HOU",
+              "teamSlug": "rockets",
+              "wins": 18,
+              "losses": 5,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601227",
+            "gameCode": "20261210/DETPHI",
+            "gameStatus": 1,
+            "gameStatusText": "7:00 pm ET",
+            "gameSequence": 4,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T19:00:00Z",
+            "gameDateTimeEst": "2026-12-10T19:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T00:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T00:00:00Z",
+            "awayTeamTime": "2026-12-10T19:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "Xfinity Mobile Arena",
+            "arenaState": "PA",
+            "arenaCity": "Philadelphia",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001839,
+                  "broadcasterDisplay": "NBCSP/PCK-PHI",
+                  "broadcasterAbbreviation": "NBCSP/PCK-PHI",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612755,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1434,
+                  "broadcasterDisplay": "97.5 The Fanatic",
+                  "broadcasterAbbreviation": "WPEN",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612755,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001823,
+                  "broadcasterDisplay": "TV20 Detroit/DAZN-DET",
+                  "broadcasterAbbreviation": "WMYD/DAZN-DET",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.dazn.com/home/16ovzgf59iyzt1stiagr3pa5cm?origin=GMF",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612765,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1188,
+                  "broadcasterDisplay": "97.1 FM The Ticket",
+                  "broadcasterAbbreviation": "WXYT",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612765,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612755,
+              "teamName": "76ers",
+              "teamCity": "Philadelphia",
+              "teamTricode": "PHI",
+              "teamSlug": "sixers",
+              "wins": 18,
+              "losses": 6,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612765,
+              "teamName": "Pistons",
+              "teamCity": "Detroit",
+              "teamTricode": "DET",
+              "teamSlug": "pistons",
+              "wins": 14,
+              "losses": 8,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          },
+          {
+            "gameId": "0022601228",
+            "gameCode": "20261210/PORDAL",
+            "gameStatus": 1,
+            "gameStatusText": "8:00 pm ET",
+            "gameSequence": 8,
+            "gameDateEst": "2026-12-10T00:00:00Z",
+            "gameTimeEst": "1900-01-01T20:00:00Z",
+            "gameDateTimeEst": "2026-12-10T20:00:00Z",
+            "gameDateUTC": "2026-12-10T05:00:00Z",
+            "gameTimeUTC": "1900-01-01T01:00:00Z",
+            "gameDateTimeUTC": "2026-12-11T01:00:00Z",
+            "awayTeamTime": "2026-12-10T17:00:00Z",
+            "homeTeamTime": "2026-12-10T19:00:00Z",
+            "day": "Thu",
+            "monthNum": 12,
+            "weekNumber": 8,
+            "weekName": "Week 8",
+            "ifNecessary": false,
+            "seriesGameNumber": "",
+            "gameLabel": "",
+            "gameSubLabel": "",
+            "seriesText": "",
+            "arenaName": "American Airlines Center",
+            "arenaState": "TX",
+            "arenaCity": "Dallas",
+            "postponedStatus": "N",
+            "branchLink": "",
+            "gameSubtype": "",
+            "isNeutral": false,
+            "broadcasters": {
+              "nationalTvBroadcasters": [],
+              "nationalRadioBroadcasters": [
+                {
+                  "broadcasterScope": "natl",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001098,
+                  "broadcasterDisplay": "SiriusXM",
+                  "broadcasterAbbreviation": "SiriusXM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "https://www.siriusxm.com/sports/nba",
+                  "regionId": 1,
+                  "broadcasterTeamId": -1,
+                  "broadcasterRanking": null
+                }
+              ],
+              "nationalOttBroadcasters": [],
+              "homeTvBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001225,
+                  "broadcasterDisplay": "KFAA",
+                  "broadcasterAbbreviation": "KFAA",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612742,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeRadioBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1001885,
+                  "broadcasterDisplay": "105.3 The Fan / S: KFZO-FM",
+                  "broadcasterAbbreviation": "KRLD-FM/KFZO-FM",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612742,
+                  "broadcasterRanking": null
+                }
+              ],
+              "homeOttBroadcasters": [
+                {
+                  "broadcasterScope": "home",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001022,
+                  "broadcasterDisplay": "MavsTV+",
+                  "broadcasterAbbreviation": "DTC-DAL",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612742,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayTvBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "tv",
+                  "broadcasterId": 1001196,
+                  "broadcasterDisplay": "KUNP",
+                  "broadcasterAbbreviation": "KUNP",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612757,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayRadioBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "radio",
+                  "broadcasterId": 1472,
+                  "broadcasterDisplay": "Rip City Radio 620",
+                  "broadcasterAbbreviation": "KPOJ",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612757,
+                  "broadcasterRanking": null
+                }
+              ],
+              "awayOttBroadcasters": [
+                {
+                  "broadcasterScope": "away",
+                  "broadcasterMedia": "ott",
+                  "broadcasterId": 1001128,
+                  "broadcasterDisplay": "BlazerVision",
+                  "broadcasterAbbreviation": "DTC-POR",
+                  "broadcasterDescription": "",
+                  "tapeDelayComments": "",
+                  "broadcasterVideoLink": "",
+                  "regionId": 1,
+                  "broadcasterTeamId": 1610612757,
+                  "broadcasterRanking": null
+                }
+              ],
+              "intlRadioBroadcasters": [],
+              "intlTvBroadcasters": [],
+              "intlOttBroadcasters": []
+            },
+            "homeTeam": {
+              "teamId": 1610612742,
+              "teamName": "Mavericks",
+              "teamCity": "Dallas",
+              "teamTricode": "DAL",
+              "teamSlug": "mavericks",
+              "wins": 12,
+              "losses": 10,
+              "score": 0,
+              "seed": 0
+            },
+            "awayTeam": {
+              "teamId": 1610612757,
+              "teamName": "Trail Blazers",
+              "teamCity": "Portland",
+              "teamTricode": "POR",
+              "teamSlug": "blazers",
+              "wins": 15,
+              "losses": 8,
+              "score": 0,
+              "seed": 0
+            },
+            "pointsLeaders": []
+          }
+        ]
+      }
+    ],
+    "weeks": [
+      {
+        "weekNumber": 1,
+        "weekName": "Week 1",
+        "startDate": "2026-10-20T00:00:00Z",
+        "endDate": "2026-10-25T00:00:00Z"
+      },
+      {
+        "weekNumber": 2,
+        "weekName": "Week 2",
+        "startDate": "2026-10-26T00:00:00Z",
+        "endDate": "2026-11-01T00:00:00Z"
+      },
+      {
+        "weekNumber": 3,
+        "weekName": "Week 3",
+        "startDate": "2026-11-02T00:00:00Z",
+        "endDate": "2026-11-08T00:00:00Z"
+      },
+      {
+        "weekNumber": 4,
+        "weekName": "Week 4",
+        "startDate": "2026-11-09T00:00:00Z",
+        "endDate": "2026-11-15T00:00:00Z"
+      },
+      {
+        "weekNumber": 5,
+        "weekName": "Week 5",
+        "startDate": "2026-11-16T00:00:00Z",
+        "endDate": "2026-11-22T00:00:00Z"
+      },
+      {
+        "weekNumber": 6,
+        "weekName": "Week 6",
+        "startDate": "2026-11-23T00:00:00Z",
+        "endDate": "2026-11-29T00:00:00Z"
+      },
+      {
+        "weekNumber": 7,
+        "weekName": "Week 7",
+        "startDate": "2026-11-30T00:00:00Z",
+        "endDate": "2026-12-06T00:00:00Z"
+      },
+      {
+        "weekNumber": 8,
+        "weekName": "Week 8",
+        "startDate": "2026-12-07T00:00:00Z",
+        "endDate": "2026-12-13T00:00:00Z"
+      },
+      {
+        "weekNumber": 9,
+        "weekName": "Week 9",
+        "startDate": "2026-12-14T00:00:00Z",
+        "endDate": "2026-12-20T00:00:00Z"
+      },
+      {
+        "weekNumber": 10,
+        "weekName": "Week 10",
+        "startDate": "2026-12-21T00:00:00Z",
+        "endDate": "2026-12-27T00:00:00Z"
+      },
+      {
+        "weekNumber": 11,
+        "weekName": "Week 11",
+        "startDate": "2026-12-28T00:00:00Z",
+        "endDate": "2027-01-03T00:00:00Z"
+      },
+      {
+        "weekNumber": 12,
+        "weekName": "Week 12",
+        "startDate": "2027-01-04T00:00:00Z",
+        "endDate": "2027-01-10T00:00:00Z"
+      },
+      {
+        "weekNumber": 13,
+        "weekName": "Week 13",
+        "startDate": "2027-01-11T00:00:00Z",
+        "endDate": "2027-01-17T00:00:00Z"
+      },
+      {
+        "weekNumber": 14,
+        "weekName": "Week 14",
+        "startDate": "2027-01-18T00:00:00Z",
+        "endDate": "2027-01-24T00:00:00Z"
+      },
+      {
+        "weekNumber": 15,
+        "weekName": "Week 15",
+        "startDate": "2027-01-25T00:00:00Z",
+        "endDate": "2027-01-31T00:00:00Z"
+      },
+      {
+        "weekNumber": 16,
+        "weekName": "Week 16",
+        "startDate": "2027-02-01T00:00:00Z",
+        "endDate": "2027-02-07T00:00:00Z"
+      },
+      {
+        "weekNumber": 17,
+        "weekName": "Week 17",
+        "startDate": "2027-02-08T00:00:00Z",
+        "endDate": "2027-02-14T00:00:00Z"
+      },
+      {
+        "weekNumber": 18,
+        "weekName": "Week 18",
+        "startDate": "2027-02-15T00:00:00Z",
+        "endDate": "2027-02-21T00:00:00Z"
+      },
+      {
+        "weekNumber": 19,
+        "weekName": "Week 19",
+        "startDate": "2027-02-22T00:00:00Z",
+        "endDate": "2027-02-28T00:00:00Z"
+      },
+      {
+        "weekNumber": 20,
+        "weekName": "Week 20",
+        "startDate": "2027-03-01T00:00:00Z",
+        "endDate": "2027-03-07T00:00:00Z"
+      },
+      {
+        "weekNumber": 21,
+        "weekName": "Week 21",
+        "startDate": "2027-03-08T00:00:00Z",
+        "endDate": "2027-03-14T00:00:00Z"
+      },
+      {
+        "weekNumber": 22,
+        "weekName": "Week 22",
+        "startDate": "2027-03-15T00:00:00Z",
+        "endDate": "2027-03-21T00:00:00Z"
+      },
+      {
+        "weekNumber": 23,
+        "weekName": "Week 23",
+        "startDate": "2027-03-22T00:00:00Z",
+        "endDate": "2027-03-28T00:00:00Z"
+      },
+      {
+        "weekNumber": 24,
+        "weekName": "Week 24",
+        "startDate": "2027-03-29T00:00:00Z",
+        "endDate": "2027-04-04T00:00:00Z"
+      },
+      {
+        "weekNumber": 25,
+        "weekName": "Week 25",
+        "startDate": "2027-04-05T00:00:00Z",
+        "endDate": "2027-04-11T00:00:00Z"
+      },
+      {
+        "weekNumber": 8,
+        "weekName": "Week 8",
+        "startDate": "2026-12-07T00:00:00Z",
+        "endDate": "2026-12-13T00:00:00Z"
+      }
+    ],
+    "broadcasterList": [
+      {
+        "broadcasterId": 1,
+        "broadcasterDisplay": "ABC",
+        "broadcasterAbbreviation": "ABC",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 2,
+        "broadcasterDisplay": "ESPN",
+        "broadcasterAbbreviation": "ESPN",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 7,
+        "broadcasterDisplay": "NBA TV",
+        "broadcasterAbbreviation": "NBA TV",
+        "broadcasterDescription": "Watch with League Pass or your TV subscription",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 127,
+        "broadcasterDisplay": "ESPN2",
+        "broadcasterAbbreviation": "ESPN2",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 147,
+        "broadcasterDisplay": "Telemundo",
+        "broadcasterAbbreviation": "Telemundo",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1000664,
+        "broadcasterDisplay": "Prime Video",
+        "broadcasterAbbreviation": "Amazon",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1001178,
+        "broadcasterDisplay": "Disney+",
+        "broadcasterAbbreviation": "Disney+",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1001452,
+        "broadcasterDisplay": "NBC",
+        "broadcasterAbbreviation": "NBC",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1001453,
+        "broadcasterDisplay": "Peacock",
+        "broadcasterAbbreviation": "Peacock",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1001488,
+        "broadcasterDisplay": "NBC Sports Network",
+        "broadcasterAbbreviation": "NBCSN",
+        "broadcasterDescription": "",
+        "regionId": 1
+      },
+      {
+        "broadcasterId": 1001588,
+        "broadcasterDisplay": "Disney Channel",
+        "broadcasterAbbreviation": "Disney",
+        "broadcasterDescription": "",
+        "regionId": 1
+      }
+    ]
+  }
+}
